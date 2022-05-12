@@ -2,7 +2,7 @@
 
 [Hypatia Arroway](https://github.com/OliviaMGiles/NameOfThisland/wiki/Hypatia-Arroway)
 
-# Timeline
+# [Timeline](https://github.com/OliviaMGiles/NameOfThisland/wiki/Timeline)
 
 Chapter 1: By the Book
 
