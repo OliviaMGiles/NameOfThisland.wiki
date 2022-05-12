@@ -1,6 +1,6 @@
 # Characters
 
-Hypatia
+[Hypatia Arroway](https://github.com/OliviaMGiles/NameOfThisland/wiki/Hypatia-Arroway)
 
 # Timeline
 
