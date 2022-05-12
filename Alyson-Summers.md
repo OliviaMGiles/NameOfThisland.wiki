@@ -1,4 +1,4 @@
-Alyson Summers
+![](https://github.com/OliviaMGiles/NameOfThisland/blob/main/images/Alyson.png)
 
 **Archetype:** Blue/White. Child prodigy. (The Expert playbook)
 
