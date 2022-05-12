@@ -1,3 +1,5 @@
+![](https://github.com/OliviaMGiles/NameOfThisland/blob/main/images/Hypatia.png)
+
 **Archetype:** (The Monstrous Playbook) Laid-back cynical/postmodern hipster college kid. Red/Blue. Values creativity, freedom. Has a "Dark Side."
 
 **Background:** Hypatia grew up as an adopted only child to older parents. She had lots of freedom and support throughout her childhood. She embraced her weirdness and leaned into it, going out of her way to find and express odd opinions and styles, putting some effort to defy and subvert other's expectations. In late high school, she learned that she was a changeling: the offspring of a faerie and a human. As a result of that revelation, she became even more disillusioned with the idea that the world worked in a sane and objective way, and tended to the idea that perception defined everything and most people's perceptions were shit. She is currently an art student in her second year at Thisland University.
