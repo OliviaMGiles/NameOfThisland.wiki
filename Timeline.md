@@ -11,4 +11,4 @@ journey
        Plot hooks left 
 ```
 
-(It looks like mermaid wiki integration has been delayed. [Thread](https://github.com/github/feedback/discussions/11612)
+(It looks like mermaid wiki integration has been delayed. [Thread](https://github.com/github/feedback/discussions/11612))
